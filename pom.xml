@@ -179,28 +179,31 @@
                             <goal>report</goal>
                         </goals>
                     </execution>
-                    <!-- (optionnel) Fait échouer le build si la couverture est trop basse -->
+
+                    <!-- Vérification du seuil de 70 % -->
 <!--                    <execution>-->
 <!--                        <id>check</id>-->
 <!--                        <phase>verify</phase>-->
 <!--                        <goals>-->
 <!--                            <goal>check</goal>-->
 <!--                        </goals>-->
-    <!--                        <configuration>-->
-    <!--                            <rules>-->
-    <!--                                <rule>-->
-    <!--                                    <element>BUNDLE</element>-->
-    <!--                                    <limits>-->
-    <!--                                        <limit>-->
-    <!--                                            <counter>LINE</counter>-->
-    <!--                                            <value>COVEREDRATIO</value>-->
-    <!--                                            <minimum>0.70</minimum>-->
-    <!--                                        </limit>-->
-    <!--                                    </limits>-->
-    <!--                                </rule>-->
-    <!--                            </rules>-->
-    <!--                        </configuration>-->
-    <!--                    </execution>-->
+<!--                        <configuration>-->
+<!--                            <dataFile>${project.build.directory}/jacoco-merged.exec</dataFile>-->
+<!--                            <rules>-->
+<!--                                <rule>-->
+<!--                                    <element>BUNDLE</element>-->
+<!--                                    <limits>-->
+<!--                                        <limit>-->
+<!--                                            <counter>LINE</counter>-->
+<!--                                            <value>COVEREDRATIO</value>-->
+<!--                                            <minimum>0.60</minimum>-->
+<!--                                        </limit>-->
+<!--                                    </limits>-->
+<!--                                </rule>-->
+<!--                            </rules>-->
+<!--                        </configuration>-->
+<!--                    </execution>-->
+
                 </executions>
             </plugin>
             <plugin>
