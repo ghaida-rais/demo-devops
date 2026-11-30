@@ -9,3 +9,5 @@ target/*.jar.original
 target/site
 target/test-classes
 target/classes
+
+token
