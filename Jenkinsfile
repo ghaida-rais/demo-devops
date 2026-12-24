@@ -48,7 +48,7 @@ pipeline {
                         usernameVariable: 'DH_USER', passwordVariable: 'DH_TOKEN')]) {
                     sh '''echo "$DH_TOKEN" | docker login -u "$DH_USER" --password-stdin
 docker tag $IMAGE:$TAG $DH_USER/$IMAGE:jenkins-$TAG
-docker push $DH_USER/$IMAGE:jenkins-$TAG
+docker push $DH_USER/$IMAGE:jenkins-$TAG || docker push $DH_USER/$IMAGE:jenkins-$TAG || docker push $DH_USER/$IMAGE:jenkins-$TAG
 docker logout'''
                 }
             }
